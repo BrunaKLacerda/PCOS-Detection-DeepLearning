@@ -58,8 +58,8 @@ Model selection depends on the cost of error: recall matters most in a screening
 
 ## Contents
 
-- `Integrating_Neural_Networks_and_Machine_Learning_for_PCOS_Diagnosis.ipynb` — clinical tabular pipeline and models
-- `final_version_ultrasound_pcos-deeplearning.ipynb` — ultrasound CNN and HOG+SVM pipeline
+- `pcos_clinical_tabular.ipynb` — clinical tabular pipeline and models
+- `pcos_ultrasound_cnn.ipynb` — ultrasound CNN and HOG+SVM pipeline
 - `IS675_Final_Report.pdf` — full write-up, figures, and evaluation
 
 ## References
